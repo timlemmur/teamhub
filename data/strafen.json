@@ -1,5 +1,14 @@
 [
   {
+    "id": 1795365528619,
+    "datum": "22.11.2026",
+    "name": "Nils",
+    "grund": "Heber verworfen / Aufsetzer übers Tor",
+    "betrag": 2,
+    "bezahlt": false,
+    "bezahltAm": null
+  },
+  {
     "id": 1795365494371,
     "datum": "22.11.2026",
     "name": "Perez",
