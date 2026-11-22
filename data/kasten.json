@@ -61,5 +61,14 @@
     "grund": "30 Tor gegen waldsee ",
     "anzahl": 1,
     "typ": "KASTEN"
+  },
+  {
+    "id": 1795368480846,
+    "datum": "22.11.2026",
+    "name": "Nils",
+    "spieler": "Nils",
+    "grund": "Scheiß Heber beim 7 m ",
+    "anzahl": 1,
+    "typ": "KASTEN"
   }
 ]
