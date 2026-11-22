@@ -52,5 +52,14 @@
     "grund": "Strafe Laut Gordon 11.11.26",
     "anzahl": 1,
     "typ": "KABINENFEST"
+  },
+  {
+    "id": 1795365562121,
+    "datum": "22.11.2026",
+    "name": "Jannis",
+    "spieler": "Jannis",
+    "grund": "30 Tor gegen waldsee ",
+    "anzahl": 1,
+    "typ": "KASTEN"
   }
 ]
