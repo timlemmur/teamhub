@@ -79,5 +79,14 @@
     "grund": "Kabinen fest 40 Tor gegen südpafalz Tiger ",
     "anzahl": 1,
     "typ": "KASTEN"
+  },
+  {
+    "id": 1795890846523,
+    "datum": "28.11.2026",
+    "name": "Chris",
+    "spieler": "Chris",
+    "grund": "30 Tor  gegen südpfalz Tiger ",
+    "anzahl": 1,
+    "typ": "KASTEN"
   }
 ]
