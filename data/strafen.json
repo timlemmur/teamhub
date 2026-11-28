@@ -1,5 +1,14 @@
 [
   {
+    "id": 1795861722412,
+    "datum": "28.11.2026",
+    "name": "Chris",
+    "grund": "Bier verschüttet",
+    "betrag": 5,
+    "bezahlt": false,
+    "bezahltAm": null
+  },
+  {
     "id": 1795365528619,
     "datum": "22.11.2026",
     "name": "Nils",
