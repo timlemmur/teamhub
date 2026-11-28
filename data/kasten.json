@@ -70,5 +70,14 @@
     "grund": "Scheiß Heber beim 7 m ",
     "anzahl": 1,
     "typ": "KASTEN"
+  },
+  {
+    "id": 1795890753286,
+    "datum": "28.11.2026",
+    "name": "Mateo",
+    "spieler": "Mateo",
+    "grund": "Kabinen fest 40 Tor gegen südpafalz Tiger ",
+    "anzahl": 1,
+    "typ": "KASTEN"
   }
 ]
