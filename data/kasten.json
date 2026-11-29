@@ -97,5 +97,14 @@
     "grund": "30 Tor verweigert gegen südpfalz Tiger ",
     "anzahl": 1,
     "typ": "KASTEN"
+  },
+  {
+    "id": 1795949517228,
+    "datum": "29.11.2026",
+    "name": "Gordon",
+    "spieler": "Gordon",
+    "grund": "40 Tore im Spiel südpfalz Tiger ",
+    "anzahl": 1,
+    "typ": "KASTEN"
   }
 ]
