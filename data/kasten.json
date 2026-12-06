@@ -106,5 +106,14 @@
     "grund": "40 Tore im Spiel südpfalz Tiger ",
     "anzahl": 1,
     "typ": "KASTEN"
+  },
+  {
+    "id": 1796577761010,
+    "datum": "6.12.2026",
+    "name": "Harry",
+    "spieler": "Harry",
+    "grund": "Bier Kiste vergessen ",
+    "anzahl": 1,
+    "typ": "KABINENFEST"
   }
 ]
