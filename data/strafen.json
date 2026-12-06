@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796583539189,
+    "datum": "6.12.2026",
+    "name": "Len",
+    "grund": "Amt vergessen (Fußball, Eisbox, etc.)",
+    "betrag": 3,
+    "bezahlt": false,
+    "bezahltAm": null
+  },
+  {
     "id": 1796583501851,
     "datum": "6.12.2026",
     "name": "Fabi",
