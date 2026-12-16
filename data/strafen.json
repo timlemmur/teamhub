@@ -169,8 +169,8 @@
     "name": "Jannis",
     "grund": "Sachen in der Halle vergessen (max. 10€) (5x)",
     "betrag": 10,
-    "bezahlt": false,
-    "bezahltAm": null
+    "bezahlt": true,
+    "bezahltAm": "16.12.2026"
   },
   {
     "id": 1791130010848,
